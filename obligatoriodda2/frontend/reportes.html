@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Reportes</title>
+    <script src="reportes.js" defer></script>
+</head>
+<body>
+
+    <h1>Reportes</h1>
+
+    <!-- a. Contenidos con más de N reproducciones -->
+    <section>
+        <h2>Contenidos con más de N reproducciones</h2>
+        <button onclick="listarContConNReprod()">Generar</button>
+        <table border="1" cellpadding="5">
+            <thead>
+                <tr>
+                    <th>Título</th>
+                    <th>Cantidad de reproducciones</th>
+                </tr>
+            </thead>
+            <tbody id="tablaContReprod"></tbody>
+        </table>
+    </section>
+
+    <hr>
+
+    <!-- b. Usuarios Premium y Estándar por fecha de registro -->
+    <section>
+        <h2>Usuarios por fecha de registro</h2>
+        <label>Fecha:</label>
+        <input type="date" id="fechaUsuarios">
+        <button onclick="listarUsuariosXFecha()">Filtrar</button>
+        <table border="1" cellpadding="5">
+            <thead>
+                <tr>
+                    <th>ID</th>
+                    <th>Nombre</th>
+                    <th>Email</th>
+                    <th>Tipo</th>
+                    <th>Fecha Registro</th>
+                </tr>
+            </thead>
+            <tbody id="tablaUsuariosFecha"></tbody>
+        </table>
+    </section>
+
+    <hr>
+
+    <!-- c. Reproducciones por usuario -->
+    <section>
+        <h2>Reproducciones de un usuario</h2>
+        <label>ID Usuario:</label>
+        <input type="number" id="idUsuarioRepro">
+        <button onclick="listarReproduccionesXUsuario()">Buscar</button>
+        <table border="1" cellpadding="5">
+            <thead>
+                <tr>
+                    <th>ID Reproducción</th>
+                    <th>Contenido</th>
+                    <th>Duración</th>
+                    <th>Calificación</th>
+                    <th>Fecha/Hora</th>
+                </tr>
+            </thead>
+            <tbody id="tablaReproUsuario"></tbody>
+        </table>
+    </section>
+
+    <hr>
+
+    <!-- d. Promedio calificación de un contenido -->
+    <section>
+        <h2>Promedio de calificación de un contenido</h2>
+        <label>ID Contenido:</label>
+        <input type="number" id="idContenidoPromedio">
+        <button onclick="calcularPromedio()">Calcular</button>
+        <div id="resultadoPromedio"></div>
+    </section>
+
+    <hr>
+
+    <!-- e. Contenidos reproducidos en una fecha -->
+    <section>
+        <h2>Contenidos reproducidos en una fecha</h2>
+        <label>Fecha:</label>
+        <input type="date" id="fechaContenidos">
+        <button onclick="listarContenidosXFecha()">Buscar</button>
+        <table border="1" cellpadding="5">
+            <thead>
+                <tr>
+                    <th>Título</th>
+                    <th>Fecha de reproducción</th>
+                </tr>
+            </thead>
+            <tbody id="tablaContXFecha"></tbody>
+        </table>
+    </section>
+
+</body>
+</html>

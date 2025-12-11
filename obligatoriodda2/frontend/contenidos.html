@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>CRUD Contenido</title>
+    <script src="contenidos.js" defer></script>
+</head>
+<body>
+
+    <h1>Gestión de Contenidos</h1>
+
+    <!-- FORMULARIO -->
+    <form id="formContenido">
+        <input type="hidden" id="id">
+
+        <label>Título:</label>
+        <input type="text" id="titulo" required>
+
+        <label>Descripción:</label>
+        <input type="text" id="descripcion">
+
+        <label>Duración (min):</label>
+        <input type="number" id="duracion">
+
+        <label>Fecha Estreno:</label>
+        <input type="date" id="fechaEstreno" required>
+
+        <label>Precio:</label>
+        <input type="number" id="precio" step="0.01">
+
+        <label>Categoría ID:</label>
+        <input type="number" id="categoriaId" required>
+
+        <label>Imagen URL:</label>
+        <input type="text" id="imagen">
+
+        <label>Exclusivo Premium:</label>
+        <input type="checkbox" id="exclusivo">
+
+        <br><br>
+
+        <button type="submit">Guardar</button>
+        <button type="button" onclick="limpiarFormulario()">Cancelar</button>
+    </form>
+
+    <hr>
+
+    <!-- LISTADO -->
+    <h2>Listado</h2>
+    <table border="1" cellpadding="8">
+        <thead>
+            <tr>
+                <th>ID</th>
+                <th>Título</th>
+                <th>Categoría</th>
+                <th>Precio</th>
+                <th>Acciones</th>
+            </tr>
+        </thead>
+        <tbody id="tablaContenidos"></tbody>
+    </table>
+
+</body>
+</html>
+
